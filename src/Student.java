@@ -11,6 +11,7 @@ public class Student {
         this.gpa = 0.0;
         this.credits = 0;
     }
+//getters
     public String getName() {
         return name;
     }
@@ -26,6 +27,7 @@ public class Student {
     public int getCredits() {
         return credits;
     }
+//setters
     public void setName(String name) {
         this.name = name;
     }
